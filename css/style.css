@@ -1,0 +1,33 @@
+body{
+    max-width: 80%;
+    border: 2px solid black;
+    margin: 5% auto;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(219, 218, 218);
+}
+
+
+#capa{
+    
+}
+
+.section-capa{
+    background-color: rosybrown;
+}
+
+.section-artigos{
+    background-color: rgb(233, 215, 215);
+    padding-top: 5%;
+}
+
+
+footer{
+    background-color: rgb(219, 218, 218);
+    text-align: center;
+    padding: 1% 0;
+}
